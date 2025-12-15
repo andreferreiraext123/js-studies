@@ -33,4 +33,46 @@ Developer tools, allow us to see errors, run commands, examine variables...
 
 ## Javascript fundamentlas
 Lets learn the script building fundamentals.
-last stop: https://javascript.info/hello-world
+
+For server-side environments like node.js, you can execute the script with a command like "node my.js" (How to execute in the server-side)
+
+## The "script" tag
+Javascript programs can be inserted almost anywhere into an HTML document using the <script> tag.
+The <script> tag, contains javascript code which is automatically executed when the browser processes the tag.
+
+## Language attribute: '<script> language=...>'
+This attribute was meant to show the language of the script, this attribute no longer makes sense because *js* is the default language.
+
+## External Scripts
+if we have a lot of javascript code, we can put it into a separate file.
+Script files are attached to HTML with the *src* attribute
+```javascript
+<script src="/path/to/script.js"></script>
+```
+to attach several scripts, use multiple tags:
+```javascript
+<scricpt> src="/js/scricpt1.js"</script>
+<scricpt> src="/js/scricpt2.js"</script>
+```
+
+*Note*: As a rule, the simplest scripts are put into HTML, more complex ones resides in separate files. The benefit of a separate browser will download it and storage its in cache.
+
+
+## Statements
+*A computer program is a list of 'instructions' to be executed by a computer, these instructions are called statements*
+
+*Semicolons separate javascript statement*
+
+```javascript
+let a, b, c; //Declare 3 variables
+a = 5; // Assign 5 to a
+b = 4; // Assign 4 to b
+c = 10; // Assign 10 to c
+```
+Each statement should be separated by semicolons.
+
+*A semicolon may be omitted in most cases when a line break exists...*
+```javascript
+alert('Hello') // When there's a line break its like a semicolon, this is called automatic semicolon insertion
+alert('World')
+```
