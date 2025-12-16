@@ -76,3 +76,33 @@ Each statement should be separated by semicolons.
 alert('Hello') // When there's a line break its like a semicolon, this is called automatic semicolon insertion
 alert('World')
 ```
+
+## Comments
+As time goes on, programs become more complex and it becomes necessary to add comments which describe what the code does and why.
+*Comments are used to discribe a functions, statement or any line of code*
+
+One-line comments start with two forward slash characters
+```javascript
+// Thus line is commented
+```
+Multiple comments start with a forward slash and an asterisk 
+```javascript
+/*
+these
+lines
+are
+commented
+*/
+```
+
+*Quite soon we’re going to learn functions (a way to group commands), so let’s note in advance that "use strict" can be put at the beginning of a function. Doing that enables strict mode in that function only. But usually people use it for the whole script.*
+
+![alt text](assets/strict.png)
+
+```txt
+Strict Mode ("modo estrito") é um modo especial do JavaScript que torna a linguagem mais rigorosa, ajudando a:
+Evitar erros comuns
+Impedir comportamentos perigosos
+Escrever código mais previsível e seguro
+Ele não adiciona novas funcionalidades, mas muda a forma como o JavaScript se comporta.
+```
