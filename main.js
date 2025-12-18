@@ -1,5 +1,5 @@
-let a = 10, b = 20, c = 30;
+"use strict";
+// Ask the user name
 
-let s = a + b + c;
-
-console.log("The sum is " + s);
+let currentUserName = prompt("Whats your name?","");
+alert(`Your name is ${currentUserName}`);

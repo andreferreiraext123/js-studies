@@ -106,3 +106,78 @@ Impedir comportamentos perigosos
 Escrever código mais previsível e seguro
 Ele não adiciona novas funcionalidades, mas muda a forma como o JavaScript se comporta.
 ```
+
+## Constants
+When you want to store a value that you know u will not change, you can declare it as a *const* instead *let*
+const are variables that is 
+```javascript
+const myBirthday = '10.01.1920'
+```
+Variables declared using const are called *“constants”*. They cannot be reassigned. An attempt to do so would cause an error:
+
+### Summary about variables
+*let* is a modern declaration
+*var* is an old-school variable declaration. Normally we don't use it at all
+*const* is like let, but the value of the variable can't be changed.
+
+## Interaction: alert, prompt, confirm
+Some functions to interact with the user via browser
+
+### Alert
+*alert*: This one show an alert in the browser ands waits for the user press 'ok'.
+```javascript
+alert("Hello");
+```
+This mini-window is called a *modol window*. The word modol means that the user can't interact with the rest of the site until they press ok. 
+
+### Prompt
+```javascript
+result = prompt(title, [default]); // title: the text show the visitor, default: an optional second parameter, the initial value for the input field
+```
+*Note*: The square brackets around default in the syntax above denote that parameter is optional, not required.
+
+```javascript
+let age = prompt("How old are you?", 20); //prompt is the input, 20 is the default value, the value is stored in the variable 'age'
+alert(`You are ${age} years old`); //
+
+```
+if the user press on 'cancel' it will print 'null' as the 'age' variable value
+
+
+### Confirm
+The function *confirm* shows a modol window with a question and two buttons: *Ok* and *Cancel*.
+The result is true if ok is pressed or false otherwise.
+
+```javascript
+let isBoss = confirm("Are the boss?");
+alert(isBoss); // true if ok is pressed
+```
+
+## Type Conversions
+![alt text](assets/typeConversions.png)
+Most of the time, operators and functions automatically convert the values given to them to the right type.
+
+For example, alert automatically converts any value to a string to show it. Mathematical operations convert values to numbers.
+*There are cases that we need explicity convert a value to the expected type*
+
+*String Conversion*: String conversion happens when we need to convert a value type to become a string
+```javascript
+let value = true; // The value is a boolean
+alert(typeof value); // Output Boolean
+
+value = String(value); // Will convert it to a string value
+alert(typeof value); // String
+```
+*Numeric conversion*: Numeric conversion in mathematical functions and expressions happens automatically.
+
+```javascript
+alert("6" / "2"); // The results will automatically converted to a number type
+```
+We can use the *Number(value)* function to explicity convert the value to a number
+```javascript
+let numberString = "123";
+alert(typeof numberString); // String
+
+let numberNum = Number(numberString);
+alert(typeof numberNum); // Number
+```
