@@ -181,3 +181,105 @@ alert(typeof numberString); // String
 let numberNum = Number(numberString);
 alert(typeof numberNum); // Number
 ```
+
+## Comparisons
+There are many operators in math and they are all translated to Javascript.
+In js they are written like:
+
+Greater/less than: 
+```javascript
+a > b // Theres a comparison here, a is greater than b
+a < b // a is less than b
+```
+Greater/less than or equals: 
+```javascript
+a >= b // a is greater and/or equals than b
+a <= b // a is less and/or equals than b
+```
+When there's double equals its not an assigmnent, means the equality test, while a single one a = b means an assignment.
+```javascript
+a == b // a is equals the b
+a = b // assigning a new value to the variable called *a* with the value in the variable *b*
+```
+Not equals: In maths the notation is ≠, but in JavaScript it’s written as a != b.
+```javascript
+a != b // a is different than b
+```
+
+*Note*: All comparison operators return a boolean value as the result of the comparison
+*Boolean is the result*
+*true*: means correct, true, 1
+*false*: means incorrect, false, 0
+
+*A strict equality operator === checks the equality without type conversion.*
+```javascript
+let a = 1;
+let b = '1';
+
+let result = a == b; // true
+result = a === b; // false (it checks if is the same without type conversion)
+alert( 0 === false ); // false, because the types are different
+alert( null === undefined ); // false
+
+```
+![alt text](assets/comparisons.png)
+---
+
+## Conditionals branchs 'if' '?'
+Many times we need to perform different actions based on differrent conditions.
+To do that we can use the statement **if** thats can be called **question mark operator** 
+
+The **if** statement
+The if(...) statement evaluates a condition in parentheses and, if the result is true, executes a block of code.
+```javascript
+let year = prompt('In which year was ECMAScript-2015 specification published?', '');
+if (year == 2015) alert( 'You are right!' );
+```
+if you want to execute more than one statement, we have to wrap our code block inside curl braces:
+```javascript
+if (year == 2025){
+    alert("Thats the same year");
+    alertO("The same date");
+} // Above is a block of code inside curl braces
+```
+We recommend wrapping your code block with curly braces {} every time you use an if statement, even if there is only one statement to execute. Doing so improves readability.
+
+### The **else** clause
+The **if** statement may contain an optional **else** block. It executes when the conditional is falsy.
+```javascript
+let year = prompt("In which year was the ECMAScript-2015 specification published?", "");
+
+if (year == 2015) {
+    alert("Your guess is right");
+} else {
+    alert("You are wrong"); // Any value except 2015
+}
+```
+### Several conditions: **else if**
+Sometimes, we'd like to test several conditions at the same time the **else if** clause lets us do that.
+```javascript
+let year = prompt('In which year was the ECMAScript-2015 specification published?', '');
+if (year < 2015) {
+    alert('too early');
+} else if (year > 2015) {
+    alert('too late');
+} else {
+    alert('Exactly');
+}
+```
+
+### Conditional operator **?**
+Sometimes, we need to assign a variable depending on a condition.
+
+```javascript
+let accessAllowed;
+let age = prompt('How old are you?', '');
+
+if (age >= 18) {
+    accessAllowed = true;
+} else if (age < 18) {
+    accessAllowed = false;
+}
+
+alert(accessAllowed);
+```
